@@ -16,8 +16,8 @@
 1、平台预警功能  
 2、添加存储支持local,nfs，pv，pvc，volume管理  
 3、网络支持与管理  
-4、展示整个服务链路，方便服务的管理与排障  
-5、多租户支持，权限管理，做到namespaces、登录    
+4、（重点）展示整个服务链路，方便服务的管理与排障  
+5、（重点）多租户支持，权限管理，做到namespaces、登录    
 6、global DNS  
 7、Deployment更新  
 8、Daemon Sets  
@@ -33,10 +33,10 @@
   
 # 2019年5月31 #
 ### 功能点 ###
-1、lstio支持  
-2、CI/CD  
-3、helm chart  
-4、镜像仓库  
+1、镜像仓库  
+2、helm chart  
+3、CI/CD  
+4、lstio支持  
 5、web操作日志  
 ### 交付物 ###
 1、安装部署文档  
