@@ -33,11 +33,12 @@
   
 # 2019年5月31 #
 ### 功能点 ###
-1、lstio支持
-2、CI/CD
-3、helm chart
-4、镜像仓库
+1、lstio支持  
+2、CI/CD  
+3、helm chart  
+4、镜像仓库  
 5、web操作日志  
+6、service mech
 ### 交付物 ###
 1、安装部署文档  
 2、离线部署安装包  
