@@ -16,7 +16,7 @@
 2、添加存储支持local,nfs，pv，pvc，volume管理  
 3、网络支持与管理  
 4、展示整个服务链路，方便服务的管理与排障  
-5、多租户支持，权限管理，做到namespaces  
+5、多租户支持，权限管理，做到namespaces、登录    
 6、global DNS  
 7、Deployment更新  
 8、Daemon Sets  
