@@ -33,7 +33,7 @@
   
 # 2019年5月31 #
 ### 功能点 ###
-1、存储支持cephfs
+1、存储支持cephfs  
 2、镜像仓库  
 3、helm chart  
 4、istio  
