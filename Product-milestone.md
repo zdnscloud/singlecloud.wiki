@@ -17,6 +17,12 @@
 3、网络支持与管理  
 4、展示整个服务链路，方便服务的管理与排障  
 5、多租户支持，权限管理，做到namespaces  
+6、global DNS  
+7、Deployment更新  
+8、Daemon Sets  
+9、cron jobs  
+10、jobs  
+11、Secrets  
   
 ### 交付物 ###
 1、安装部署文档  
