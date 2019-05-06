@@ -19,11 +19,6 @@
 4、（重点）展示整个服务链路，方便服务的管理与排障  
 5、（重点）多租户支持，权限管理，做到namespaces、登录    
 6、global DNS  
-7、Deployment更新  
-8、Daemon Sets  
-9、cron jobs  
-10、jobs  
-11、Secrets  
   
 ### 交付物 ###
 1、安装部署文档  
@@ -34,11 +29,15 @@
 # 2019年5月31 #
 ### 功能点 ###
 1、存储支持cephfs  
-2、镜像仓库  
-3、helm chart  
-4、istio  
-5、支持CI/CD  
-6、web操作日志  
+2、镜像仓库（harbor）  
+3、集群管理、备份，升级，节点调整    
+4、Demo版本演示  
+5、Deployment更新  
+6、Daemon Sets  
+7、cron jobs  
+8、jobs  
+9、Secrets  
+
 ### 交付物 ###
 1、安装部署文档  
 2、离线部署安装包  
@@ -47,8 +46,12 @@
   
 # 2019年6月31 #
 ### 功能点 ###
-1、集群管理、备份，升级，节点调整    
+1、helm chart    
 2、ELK日志收集与分析  
+3、istio  
+4、支持CI/CD  
+5、web操作日志  
+
 ### 交付物 ###
 1、安装部署文档  
 2、离线部署安装包  
