@@ -28,13 +28,16 @@
   
 # 2019年5月31 #
 ### 功能点 ###
-1、存储支持cephfs  
-2、镜像仓库（harbor）  
-3、Demo版本演示  
+1、harbor   
+2、ceph    
+3、集群增加状态列  
 4、Daemon Sets  
 5、cron jobs  
 6、jobs  
 7、Secrets  
+8、statfullset  
+9、升降级  
+10、Demo版本演示  
 
 ### 交付物 ###
 1、安装部署文档  
@@ -45,12 +48,15 @@
 # 2019年6月31 #
 ### 功能点 ###
 1、集群管理、备份，升级，节点调整  
-2、Deployment更新  
-4、helm chart    
-5、ELK日志收集与分析  
-6、istio  
-7、支持CI/CD  
-8、web操作日志  
+2、容器管理，engin，镜像扫描，镜像管理  
+3、Service account权限追踪  
+4、资源配额，pod权限控制  
+5、存储动态创建与扩容  
+6、ELK日志收集与分析  
+7、Service mesh   
+8、支持CI/CD（世明现在做的集成进来） 
+9、helm chart    
+10、Deployment等更新,配置更新自动加载    
 
 ### 交付物 ###
 1、安装部署文档  
