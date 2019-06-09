@@ -56,7 +56,6 @@
 7、Service mesh   
 8、支持CI/CD（世明现在做的集成进来） 
 9、helm chart    
-10、Deployment等更新,配置更新自动加载    
 
 ### 交付物 ###
 1、安装部署文档  
