@@ -8,3 +8,5 @@ step 6. （责任人：相关开发）前后端启动开发
 step 7. （责任人：测试）接口测试、联调测试  
 step 8. （责任人：测试、相关开发）bug修正与回归  
 step 9. （责任人：枫）master发布，打版本tag  
+# 流程图 #
+![](https://raw.githubusercontent.com/wiki/zdnscloud/singlecloud/ProductFlow.jpg)
