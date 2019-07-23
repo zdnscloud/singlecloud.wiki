@@ -1,9 +1,9 @@
 
 # zcloudv2.0定义功能如下 #
-修复bug
+修复bug  
 1、集群可用资源获取，有时cpu和内存获取不到  
 2、资源使用情况展示只计算worker节点即可  
-新功能：  
+新功能  
 1、helm支持  
 2、rust重写vanguard替换coredns    
 3、Workload增加升级与回滚  
